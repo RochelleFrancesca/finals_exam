@@ -24,15 +24,6 @@ header p {
   margin-bottom: 20px;
 }
 
-button {
-  background-color: black;
-  background: black;
-  border: none;
-  padding: 12px 24px;
-  font-size: 1em;
-  cursor: pointer;
-  border-radius: 5px;
-}
 
 button:hover {
   background-color: wheat;
@@ -72,3 +63,4 @@ footer {
   background-color: azure;
   color: black;
 }
+
